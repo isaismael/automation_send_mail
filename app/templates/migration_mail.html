@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Migramos a una nueva página</title>
+</head>
+<body style="margin:0;padding:0;">
+<!-- Mismo estilo que el mail de compra del backend (services/api/src/mail/purchase.mail.js) -->
+<div style="background:#f4f4f5;padding:24px 12px;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#111827;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="max-width:520px;margin:0 auto;background:#ffffff;border-radius:12px;border-collapse:separate;overflow:hidden;">
+
+    <!-- Header con el logo, como la navbar de la web -->
+    <tr><td style="background:#161616;padding:20px;text-align:center;">
+      <img src="cid:$logo_cid" width="150" height="42" alt="Las Tipas Cinemas"
+           style="display:inline-block;border:0;outline:none;">
+    </td></tr>
+    <!-- Linea de acento con el degradado de la web (Outlook muestra el rojo liso) -->
+    <tr><td style="height:4px;line-height:4px;font-size:0;background-color:#ff3838;
+                   background-image:linear-gradient(to right,#ff3838,#F4D03F);">&nbsp;</td></tr>
+
+    <!-- Saludo -->
+    <tr><td style="padding:24px 20px 8px;">
+      <h1 style="margin:0 0 6px;font-size:22px;">¡Hola!</h1>
+      <p style="margin:0;color:#6b7280;font-size:14px;">Tenemos novedades para contarte</p>
+    </td></tr>
+
+    <!-- Mensaje -->
+    <tr><td style="padding:8px 20px 0;">
+      <p style="margin:0 0 12px;font-size:15px;line-height:1.6;color:#6b7280;">
+        En <strong>Cine Las Tipas</strong> renovamos nuestros sistemas y <strong>estrenamos una nueva página web</strong>,
+        pensada para que comprar tus entradas y tu candy sea más fácil que nunca.
+      </p>
+      <p style="margin:0;font-size:15px;line-height:1.6;color:#6b7280;">
+        <strong>Sos parte de nuestra comunidad</strong> y queremos seguir en contacto con vos. Por eso ya
+        pasamos tu cuenta a la nueva plataforma: <strong>no tenés que registrarte de nuevo</strong>,
+        solo ingresar con estos datos.
+      </p>
+    </td></tr>
+
+    <!-- Credenciales: mail y contraseña con el mismo recuadro -->
+    <tr><td style="padding:24px 20px 32px;text-align:center;">
+      <p style="margin:0 0 6px;font-size:12px;text-transform:uppercase;color:#6b7280;">Tu mail</p>
+      <span style="display:inline-block;max-width:100%;box-sizing:border-box;background:#f4f4f5;border:1px solid #e5e7eb;border-radius:8px;padding:10px 18px;
+                   font-size:16px;font-weight:700;word-break:break-all;
+                   -webkit-user-select:all;user-select:all;">$email</span>
+
+      <p style="margin:20px 0 6px;font-size:12px;text-transform:uppercase;color:#6b7280;">Tu contraseña</p>
+      <!-- user-select:all: en los clientes que lo soportan, un toque selecciona el valor entero -->
+      <span style="display:inline-block;background:#f4f4f5;border:1px solid #e5e7eb;border-radius:8px;padding:10px 18px;
+                   font-size:18px;font-weight:700;letter-spacing:1px;font-family:Consolas,Menlo,'Courier New',monospace;
+                   -webkit-user-select:all;user-select:all;">$password</span>
+    </td></tr>
+
+    <!-- Recomendaciones -->
+    <tr><td style="padding:16px 20px;border-top:1px solid #e5e7eb;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;color:#6b7280;border-collapse:collapse;">
+        <tr>
+          <td width="16" valign="top" style="padding:2px 0;">•</td>
+          <td style="padding:2px 0;">Por seguridad, te recomendamos cambiar la contraseña después de iniciar sesión.</td>
+        </tr>
+        <tr>
+          <td width="16" valign="top" style="padding:2px 0;">•</td>
+          <td style="padding:2px 0;">Actualizá tu información personal en el panel de tu cuenta.</td>
+        </tr>
+      </table>
+    </td></tr>
+
+    <!-- Boton -->
+    <tr><td style="padding:8px 20px 24px;">
+      <a href="$login_url"
+         style="display:block;text-align:center;background:#18181b;color:#ffffff;padding:14px;border-radius:8px;text-decoration:none;font-weight:700;">
+        Ingresar a la web
+      </a>
+      <p style="margin:20px 0 0;font-size:14px;text-align:center;color:#374151;">
+        Gracias por seguir eligiéndonos. ¡Te esperamos en la sala!
+      </p>
+    </td></tr>
+  </table>
+
+  <p style="max-width:520px;margin:16px auto 0;text-align:center;font-size:12px;color:#6b7280;">
+    Este mail se envió automáticamente, no lo respondas.
+  </p>
+</div>
+</body>
+</html>
